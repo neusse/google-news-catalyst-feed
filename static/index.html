@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google News Catalyst Feed</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-row">
+          <svg class="rss-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5.5c7.45 0 13.5 6.05 13.5 13.5M5 11c4.42 0 8 3.58 8 8M6.5 18.5h.01" />
+          </svg>
+          <h1>Google News Catalyst Feed</h1>
+        </div>
+        <div class="topbar-actions" aria-label="Data policy">
+          <span>No trade authority</span>
+          <span class="warning">RSS metadata only</span>
+          <button id="topRefreshButton" type="button" title="Refresh current search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 4v5h5m-5 4a8.1 8.1 0 0 0 15.5 2M20 20v-5h-5" />
+            </svg>
+            Refresh
+          </button>
+        </div>
+      </header>
+
+      <section class="search-panel" aria-label="Search">
+        <form id="searchForm" class="search-form">
+          <label class="search-field">
+            <span>Search terms</span>
+            <input
+              id="queryInput"
+              name="q"
+              type="search"
+              autocomplete="off"
+              placeholder="AAPL Intel chip production"
+              required
+            />
+          </label>
+          <label>
+            <span>Last 14 days</span>
+            <input id="endDateInput" type="date" />
+          </label>
+          <button class="primary-button" type="submit" title="Search Google News RSS">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m21 21-4.35-4.35m1.35-5.65a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+            </svg>
+            Search
+          </button>
+        </form>
+        <div class="feed-url" id="feedUrl">https://news.google.com/rss/search?q=yourSearchTerms</div>
+      </section>
+
+      <section class="date-section" aria-label="Last 14 days">
+        <button id="prevWindow" class="date-nav" type="button" title="Previous 14 days">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+        </button>
+        <div id="datePicker" class="date-picker" role="listbox" aria-label="Date picker"></div>
+        <button id="nextWindow" class="date-nav" type="button" title="Next 14 days">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+        </button>
+      </section>
+
+      <section class="content-grid">
+        <section class="results-panel" aria-label="Articles">
+          <div class="results-heading">
+            <div>
+              <h2 id="resultTitle">Articles</h2>
+              <p><span id="resultSummary">Enter search terms to load Google News RSS results.</span> <span id="rangeText"></span></p>
+            </div>
+            <label class="sort-field">
+              <span>Sort by</span>
+              <select id="sortSelect">
+                <option value="newest">Published (newest)</option>
+                <option value="oldest">Published (oldest)</option>
+                <option value="source">Source</option>
+              </select>
+            </label>
+          </div>
+          <div id="message" class="message">Ready.</div>
+          <div id="articleList" class="article-list"></div>
+        </section>
+
+        <aside class="insight-panel" aria-label="Summary and filters">
+          <div class="insight-block">
+            <h2>Review State</h2>
+            <dl class="metrics">
+              <div>
+                <dt>Articles</dt>
+                <dd id="metricTotal">0</dd>
+              </div>
+              <div>
+                <dt>Tickers</dt>
+                <dd id="metricVisible">0</dd>
+              </div>
+              <div>
+                <dt>Sources</dt>
+                <dd id="metricSources">0</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="insight-block">
+            <h2>Top entities</h2>
+            <div id="entityList" class="entity-list">No entities loaded.</div>
+          </div>
+          <div class="insight-block">
+            <div class="panel-title-row">
+              <h2>Filters</h2>
+              <button id="clearFilters" type="button">Clear all</button>
+            </div>
+            <label class="filter-field">
+              <span>Text search</span>
+              <input id="filterInput" type="search" placeholder="GuruFocus, CNBC, INTC" />
+            </label>
+            <label class="filter-field">
+              <span>Sources</span>
+              <select id="sourceSelect">
+                <option value="">All sources</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              <span>Entities / Tickers</span>
+              <select id="tickerSelect">
+                <option value="">All</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              <span>Article type / Category</span>
+              <select id="categorySelect">
+                <option value="">All</option>
+                <option value="earnings">Earnings / guidance</option>
+                <option value="analyst">Analyst action</option>
+                <option value="deal">Deal / partnership</option>
+                <option value="legal">Legal / regulatory</option>
+              </select>
+            </label>
+            <div class="checkbox-grid">
+              <label><input id="groupToggle" type="checkbox" checked /> <span>Group by entity</span></label>
+              <label><input id="duplicateToggle" type="checkbox" /> <span>Show duplicates</span></label>
+            </div>
+          </div>
+          <div class="insight-block">
+            <h2>Top Sources</h2>
+            <div id="sourceList" class="source-list">No sources loaded.</div>
+          </div>
+          <div class="insight-block caution">
+            <h2>Trading Boundary</h2>
+            <p>
+              Use these results for catalyst discovery only. Confirm material claims
+              with broker/news/filing sources before acting.
+            </p>
+          </div>
+        </aside>
+      </section>
+      <footer class="status-bar">
+        <span><i></i> Completed</span>
+        <span id="statusCount">0 articles</span>
+        <span id="statusCoverage">Coverage: --</span>
+        <span id="statusUpdated">Updated: --</span>
+      </footer>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

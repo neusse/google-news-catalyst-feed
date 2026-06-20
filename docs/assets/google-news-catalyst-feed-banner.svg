@@ -1,0 +1,72 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Google News Catalyst Feed banner</title>
+  <desc id="desc">A polished trading news dashboard hero illustration with search controls, date counts, article rows, and source review metrics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="0.48" stop-color="#EDF6FF"/>
+      <stop offset="1" stop-color="#F7FAFC"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="887" y1="90" x2="1188" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6FCE"/>
+      <stop offset="1" stop-color="#00A895"/>
+    </linearGradient>
+    <filter id="shadow" x="52" y="42" width="1176" height="332" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1C2D44" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="clip">
+      <rect x="82" y="56" width="1116" height="278" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect width="1280" height="420" rx="32" fill="url(#bg)"/>
+  <path d="M76 356H1204" stroke="#D8E0EA" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="82" y="56" width="1116" height="278" rx="16" fill="white"/>
+    <rect x="82.5" y="56.5" width="1115" height="277" rx="15.5" stroke="#D8E0EA"/>
+    <g clip-path="url(#clip)">
+      <rect x="82" y="56" width="1116" height="46" fill="#FBFDFF"/>
+      <path d="M116 84C116 75.716 109.284 69 101 69" stroke="#0B6FCE" stroke-width="4" stroke-linecap="round"/>
+      <path d="M128 84C128 69.088 115.912 57 101 57" stroke="#0B6FCE" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+      <circle cx="101" cy="84" r="4" fill="#0B6FCE"/>
+      <text x="146" y="86" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="800">Google News Catalyst Feed</text>
+      <text x="848" y="84" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">No trade authority</text>
+      <path d="M988 75L996 89H980L988 75Z" fill="#C47A0A"/>
+      <text x="1006" y="84" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">RSS metadata only</text>
+      <rect x="1098" y="66" width="74" height="26" rx="6" fill="#F8FAFD" stroke="#D8E0EA"/>
+      <path d="M1116 78C1118.3 73.8 1124.2 72.9 1127.7 76.3C1131.2 79.7 1130.4 85.7 1126.2 88M1128 76V70M1128 76H1134" stroke="#263247" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1142" y="83" fill="#263247" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Refresh</text>
+      <line x1="82" y1="102" x2="1198" y2="102" stroke="#D8E0EA"/>
+      <text x="108" y="132" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">Search terms</text>
+      <rect x="108" y="144" width="686" height="44" rx="7" fill="white" stroke="#B7C4D4"/>
+      <path d="M138 165.5C138 158.596 132.404 153 125.5 153C118.596 153 113 158.596 113 165.5C113 172.404 118.596 178 125.5 178C128.7 178 131.6 176.8 133.8 174.8L143 184" stroke="#101827" stroke-width="2" stroke-linecap="round"/>
+      <text x="160" y="172" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">AAPL Intel chip production</text>
+      <text x="820" y="132" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">Last 14 days</text>
+      <rect x="820" y="144" width="252" height="44" rx="7" fill="white" stroke="#B7C4D4"/>
+      <text x="844" y="172" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Jun 7 - Jun 20, 2026</text>
+      <rect x="1090" y="144" width="82" height="44" rx="7" fill="#0B6FCE"/>
+      <text x="1120" y="172" fill="white" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="800">Search</text>
+      <line x1="82" y1="204" x2="1198" y2="204" stroke="#D8E0EA"/>
+      <g font-family="Segoe UI, Inter, Arial, sans-serif" text-anchor="middle">
+        <rect x="108" y="218" width="38" height="38" rx="7" fill="#F8FAFD" stroke="#D8E0EA"/>
+        <path d="M131 230L124 237L131 244" stroke="#101827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#101827" font-size="12" font-weight="700">
+          <text x="188" y="230">Sun, Jun 7</text><text x="264" y="230">Mon, Jun 8</text><text x="340" y="230">Tue, Jun 9</text><text x="416" y="230">Wed, Jun 10</text><text x="492" y="230">Thu, Jun 11</text><text x="568" y="230">Fri, Jun 12</text><text x="644" y="230">Sat, Jun 13</text><text x="720" y="230">Sun, Jun 14</text><text x="796" y="230">Mon, Jun 15</text><text x="872" y="230">Tue, Jun 16</text><text x="948" y="230">Wed, Jun 17</text><text x="1024" y="230">Thu, Jun 18</text><text x="1100" y="230">Fri, Jun 19</text>
+        </g>
+        <g fill="#101827" font-size="22" font-weight="850">
+          <text x="188" y="258">0</text><text x="264" y="258">1</text><text x="340" y="258">0</text><text x="416" y="258">0</text><text x="492" y="258">0</text><text x="568" y="258">0</text><text x="644" y="258">0</text><text x="720" y="258">0</text><text x="796" y="258">0</text><text x="872" y="258">0</text><text x="948" y="258">5</text><text x="1024" y="258">42</text><text x="1100" y="258">7</text>
+        </g>
+      </g>
+      <rect x="111" y="292" width="720" height="42" rx="0" fill="white"/>
+      <text x="108" y="318" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800">57 articles found</text>
+      <text x="250" y="318" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">RSS metadata grouped by date, source, and ticker</text>
+      <rect x="860" y="290" width="310" height="128" rx="12" fill="url(#blue)" opacity="0.12"/>
+      <text x="884" y="320" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800">Summary</text>
+      <text x="884" y="356" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="850">57</text>
+      <text x="950" y="356" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="850">9</text>
+      <text x="1006" y="356" fill="#101827" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="850">32</text>
+      <text x="884" y="378" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Articles</text>
+      <text x="950" y="378" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Tickers</text>
+      <text x="1006" y="378" fill="#344258" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Sources</text>
+    </g>
+  </g>
+</svg>
