@@ -78,6 +78,22 @@ function setMessage(text, type = "") {
   els.message.className = `message ${type}`.trim();
 }
 
+function backendHelpMessage(error) {
+  const locationHint =
+    window.location.protocol === "file:"
+      ? " The page is open from a local file."
+      : ` The page is running from ${window.location.origin}.`;
+  return [
+    "Cannot reach the local RSS API.",
+    "Start the Python server with start.ps1 and open http://127.0.0.1:8765.",
+    "This app cannot run search from a static file or GitHub Pages because browsers block direct Google News RSS requests with CORS.",
+    locationHint,
+    error?.message ? ` Browser error: ${error.message}` : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
 function escapeHtml(value) {
   return String(value ?? "")
     .replaceAll("&", "&amp;")
@@ -328,7 +344,13 @@ async function runSearch() {
 
   try {
     const response = await fetch(`/api/search?${params.toString()}`);
-    const payload = await response.json();
+    const text = await response.text();
+    let payload = {};
+    try {
+      payload = text ? JSON.parse(text) : {};
+    } catch (error) {
+      throw new Error(`Local API returned a non-JSON response. Open the app through http://127.0.0.1:8765. Response started with: ${text.slice(0, 80)}`);
+    }
     if (!response.ok) {
       throw new Error(payload.error || "Search failed.");
     }
@@ -345,7 +367,8 @@ async function runSearch() {
     state.articles = [];
     renderDatePicker();
     renderArticles();
-    setMessage(error.message, "error");
+    const message = error instanceof TypeError ? backendHelpMessage(error) : error.message;
+    setMessage(message, "error");
   }
 }
 

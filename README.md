@@ -31,10 +31,11 @@ News URL.
 
 ## Run
 
-From the repository root:
+This is a local server app, not a static-only page. Start the Python backend and
+open the app through the local HTTP URL:
 
 ```powershell
-pwsh.exe -NoProfile -ExecutionPolicy Bypass -File .\apps\google-news-catalyst-feed\start.ps1
+pwsh.exe -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
 ```
 
 Then open:
@@ -42,6 +43,11 @@ Then open:
 ```text
 http://127.0.0.1:8765
 ```
+
+Do not open `static/index.html` directly and do not expect GitHub Pages to run
+search. The browser UI calls `/api/search`, and that API route is provided by
+`server.py`. The backend is required because browsers block direct Google News
+RSS requests with CORS.
 
 ## Notes
 
